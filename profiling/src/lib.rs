@@ -5,7 +5,6 @@
 
 // This library itself does not require std, but if any features are enabled, the upstream crate
 // likely will bring in std.
-#![no_std]
 
 /// Proc macro for creating a scope around each function under struct impl block
 /// ```
